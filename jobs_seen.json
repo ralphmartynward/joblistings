@@ -1,6 +1,8 @@
 {
   "Smappen": [],
-  "Ilek": [],
+  "Ilek": [
+    "https://jobs.lever.co/ilek.fr/1bd99a18-64f1-4089-a243-7b8d27fec04d"
+  ],
   "OpenAirlines": [
     "https://www.welcometothejungle.com/companies/openairlines/jobs/platform-engineer-sre-devops-f-h_toulouse",
     "https://www.welcometothejungle.com/companies/openairlines/jobs/stage-data-mapping-outils-internes-professional-services-f-h_toulouse",
@@ -11,10 +13,11 @@
     "https://aniti.univ-toulouse.fr/wp-content/uploads/2025/10/Comue_recrute_juristeANITI_0.pdf"
   ],
   "Easymile": [
+    "https://www.welcometothejungle.com/companies/easymile/jobs/delivery-manager-navigation-cdi-toulouse-f-m_toulouse",
+    "https://www.welcometothejungle.com/companies/easymile/jobs/system-engineer-cdi-toulouse-f-m_toulouse",
     "https://www.welcometothejungle.com/companies/easymile/jobs/rdos-engineer-cdi-toulouse_toulouse",
     "https://www.welcometothejungle.com/companies/easymile/jobs/employee-augmentation-ai-agents-intern-toulouse_toulouse",
     "https://www.welcometothejungle.com/companies/easymile/jobs/improve-localization-monitoring-safety-function-internship-toulouse_toulouse",
-    "https://www.welcometothejungle.com/companies/easymile/jobs/system-engineer-cdi-toulouse-f-m_toulouse",
     "https://www.welcometothejungle.com/companies/easymile/jobs/integration-support-engineer-cdi-francazal_toulouse",
     "https://www.welcometothejungle.com/companies/easymile/jobs/embedded-software-engineer-cdi-toulouse-f-m_toulouse",
     "https://www.welcometothejungle.com/companies/easymile/jobs/v-v-engineer-cdi-francazal_toulouse"
@@ -36,29 +39,33 @@
   "Makesense": [],
   "Makesense Jobs Toulouse": [
     "https://jobs.makesense.org/fr/jobs/beyond-green-commercialle-terrain-occitanie-cdd-6zsM5NJxGIzmE6IohI5U",
+    "https://jobs.makesense.org/fr/jobs/association-la-valise-assistante-de-direction-et-de-gestion-administrative-n0FMKsxefnTZO0eep6tc",
+    "https://jobs.makesense.org/fr/jobs/agence-de-leau-adour-garonne-chargee-de-communication-et-animateurtrice-dun-reseau-jeunesse-en-contrat-dapprentissage-hf-c3Z7QtPOE7RssVEOoYbE",
     "https://jobs.makesense.org/fr/jobs/slow-village-responsable-excellence-operationnelle-et-production-evenementielle-wny7ghthUZs6wRPUTvWN",
-    "https://jobs.makesense.org/fr/jobs/reseau-compost-citoyen-directeurice-IKFJtimp8Ugpv7wIJ59R",
+    "https://jobs.makesense.org/fr/jobs/syndex-consultant-economique-et-social-fh-toulouse-0amphqDKBsilkJ2Co0bD",
+    "https://jobs.makesense.org/fr/jobs/batt-reload-stage-de-fin-detudes-ingenieure-en-mecanique-xCVdoW4oJK6K7jaLZgDG",
     "https://jobs.makesense.org/fr/jobs/3pa-chargee-de-gestion-et-danimation-dun-lieu-associatif-p4KgSXWo7nocXL9E8A92",
     "https://jobs.makesense.org/fr/jobs/fondation-apprentis-dauteuil-moniteur-educateur-ou-tisf-aemo-r-hf-V7TXM6gG8UaxOaD4as24",
     "https://jobs.makesense.org/fr/jobs/fondation-apprentis-dauteuil-assistante-social-ou-cesf-aemo-r-hf-t1SNcL8qG8KFZqGPEkPN",
-    "https://jobs.makesense.org/fr/jobs/fondation-apprentis-dauteuil-educateur-specialise-aemo-r-hf-MAmDjafiSfo4O1B8CEub",
     "https://jobs.makesense.org/fr/jobs/france-active-conseillere-en-strategie-economique-et-financiere-des-entreprises-de-leconomie-sociale-et-solidaire-89zqHBN1zhbGz8guIMDj",
     "https://jobs.makesense.org/fr/jobs/solenciel-formateur-ou-formatrice-fle-j7ZhMVYZb6Qo6PlB5UFw",
     "https://jobs.makesense.org/fr/jobs/terre-de-liens-une-chargee-de-mission-liberalites-fondation-terre-de-liens-HfqerhRKx5EhK1OIsDMo",
+    "https://jobs.makesense.org/fr/jobs/reseau-compost-citoyen-directeurice-IKFJtimp8Ugpv7wIJ59R",
     "https://jobs.makesense.org/fr/jobs/reseau-compost-citoyen-occitanie-rcco-assistante-communication-et-sensibilisation-cShpfrrLS7EYSFA1sWzn",
     "https://jobs.makesense.org/fr/jobs/la-foret-des-lucioles-construire-les-alternatives-pour-demain-service-civique-rKcWTDST6pWmludikYEa",
     "https://jobs.makesense.org/fr/jobs/greenburo-agente-administratifve-et-back-office-eNr99K9EHH0922B2fypT",
     "https://jobs.makesense.org/fr/jobs/hetwa-stagiaire-ingenieure-ou-master-en-hydrologie-environnement-et-sig-teledetection-OtcBd4VgnxUI12Qwm8aB",
     "https://jobs.makesense.org/fr/jobs/alliance-pour-leducation-united-way-responsable-territoriale-occitanie-cdi-8j9GnrIgf9jsL2LlEl9l",
     "https://jobs.makesense.org/fr/jobs/caissalim-accompagner-et-favoriser-la-vie-democratique-dun-projet-alimentaire-durable-la-caissalim-pLa52SiEUqycyF11FYXn",
-    "https://jobs.makesense.org/fr/jobs/toulouse-metropole-direction-du-cycle-de-leau-stage-projet-pilote-pour-analyser-la-depollution-des-eaux-pluviales-par-les-sols-oQqcvg6BeLINwRhQE94d",
-    "https://jobs.makesense.org/fr/jobs/les-mots-justes-enseignante-benevole-de-francais-pour-des-refugies-mineurs-6xhzdfgyKHz4GTV1XVjl",
-    "https://jobs.makesense.org/fr/jobs/les-mots-justes-candidature-spontanee-ClS2dzIhPmIn5G58B3tt",
-    "https://jobs.makesense.org/fr/jobs/ethikis-ad-civis-candidature-spontanee-tL2F8eXXxNxjkB2WdlYr"
+    "https://jobs.makesense.org/fr/jobs/toulouse-metropole-direction-du-cycle-de-leau-stage-projet-pilote-pour-analyser-la-depollution-des-eaux-pluviales-par-les-sols-oQqcvg6BeLINwRhQE94d"
   ],
   "La Mêlée": [],
   "vorteX-io": [],
-  "Le Drive Tout Nu": [],
+  "Le Drive Tout Nu": [
+    "https://taleez.com/apply/chef-fe-de-secteur-nouvelle-aquitaine-occitanie-bordeaux-les-tout-nus-cdi",
+    "https://taleez.com/apply/chef-fe-de-secteur-ile-de-france-paris-les-tout-nus",
+    "https://taleez.com/apply/chef-fe-de-secteur-bretagne-pays-de-la-loire-normandie-nantes-les-tout-nus-cdi"
+  ],
   "Enercoop Midi-Pyrénées": [
     "https://recrutement.enercoop.fr/fr/offres/chargee-clientele-ae2e59",
     "https://recrutement.enercoop.fr/fr/offres/responsable-dequipe-back-office-energie-362b3b",
@@ -128,8 +135,7 @@
     "https://www.cls.fr/carrieres/offres-emploi/offre/?offre_id=220181&contract=&city=toulouse",
     "https://www.cls.fr/carrieres/offres-emploi/offre/?offre_id=219374&contract=&city=toulouse",
     "https://www.cls.fr/carrieres/offres-emploi/offre/?offre_id=219187&contract=&city=toulouse",
-    "https://www.cls.fr/carrieres/offres-emploi/offre/?offre_id=218578&contract=&city=toulouse",
-    "https://www.cls.fr/carrieres/offres-emploi/offre/?offre_id=199163&contract=&city=toulouse"
+    "https://www.cls.fr/carrieres/offres-emploi/offre/?offre_id=218578&contract=&city=toulouse"
   ],
   "Imajing": [],
   "Sensing (Absolut Sensing)": [],
@@ -157,15 +163,11 @@
     "https://delair.teamtailor.com/jobs/7515053-ingenieur-developpeur-fullstack-angular-rust-h-f",
     "https://delair.teamtailor.com/jobs/7165090-telepilote-operation-h-f",
     "https://delair.teamtailor.com/jobs/7122341-ingenieur-electronique-drone-sous-marin-h-f",
-    "https://delair.teamtailor.com/jobs/3330071-telepilote-d-essais-h-f"
+    "https://delair.teamtailor.com/jobs/3330071-telepilote-d-essais-h-f",
+    "https://delair.teamtailor.com/jobs/1810871-ingenieur-methodes-industrialisation-h-f"
   ],
   "Sensinov": [],
-  "AUAT": [
-    "https://www.aua-toulouse.org/stage-6-mois-assistante-detudes-en-planification-territoriale/",
-    "https://www.aua-toulouse.org/stage-6-mois-assistante-detudes-en-mobilites-et-politiques-publiques/",
-    "https://www.aua-toulouse.org/stage-6-mois-assistante-detudes-en-transition-ecologique/",
-    "https://www.aua-toulouse.org/stage-6-mois-developper-un-assistant-intelligent-de-prospective-territorialisee/"
-  ],
+  "AUAT": [],
   "Toulouse Métropole - Direction de la transition numérique": [],
   "IGN": [
     "https://www.welcometothejungle.com/companies/ign/jobs/stage-orienter-des-images-pleiades-neo-a-l-aide-de-donnees-aeriennes-f-h_toulouse",
