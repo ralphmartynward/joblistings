@@ -120,11 +120,6 @@
     "parser": "welcomekit"
   },
   {
-    "name": "Delair",
-    "url": "https://delair.teamtailor.com/jobs",
-    "parser": "teamtailor"
-  },
-  {
     "name": "Sensinov",
     "url": "https://www.welcometothejungle.com/fr/companies/sensinov/jobs",
     "parser": "welcometothejungle"
